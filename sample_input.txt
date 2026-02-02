@@ -1,0 +1,329 @@
+================================================================================
+                     SAMPLE DATA EXTRACTION TEST INPUT
+================================================================================
+This document contains realistic examples of structured data as it might appear
+in production systems, API responses, or user-generated content. It includes
+both valid data and edge cases to test extraction robustness.
+
+================================================================================
+SECTION 1: EMAIL ADDRESSES
+================================================================================
+
+Our customer support team can be reached at the following addresses:
+
+Primary Support Contacts:
+- General inquiries: support@techcorp.com
+- Sales team: sales.department@techcorp.io
+- Technical support: tech.support@techcorp.co.uk
+- Billing questions: billing+inquiries@payments.techcorp.com
+
+Employee Directory (Sample):
+- John Smith: john.smith@company.org
+- Maria García: maria.garcia123@startup.io
+- James O'Brien: james_obrien@enterprise.co.uk
+- Dr. Sarah Chen: s.chen.md@hospital.healthcare.org
+- Alex Johnson-Williams: alex.johnson-williams@consulting.firm.com
+
+Newsletter Subscriptions:
+Contact newsletter@updates.example.com to subscribe or info+subscribe@mail.example.org
+
+Edge Cases:
+- Disposable email: user1234@tempmail.net
+- With numbers: contact2024@domain123.com
+- Long TLD: user@example.technology
+- Subdomain: admin@mail.server.company.co.uk
+
+================================================================================
+SECTION 2: URLs (Web Addresses)
+================================================================================
+
+Company Resources:
+- Main website: https://www.techcorp.com
+- Developer portal: https://developers.techcorp.io/docs
+- API endpoint: https://api.techcorp.com/v2/users
+- Status page: https://status.techcorp.com/incidents
+
+Documentation Links:
+Visit https://docs.example.org/getting-started for the quickstart guide.
+API reference available at https://api.example.com/v1/docs?format=json&lang=en
+Download resources from https://cdn.example.net/assets/2024/resources.zip
+
+Social & External:
+- Blog: https://blog.company.io/articles/2024/01/new-features
+- LinkedIn: https://www.linkedin.com/company/techcorp
+- GitHub repo: https://github.com/techcorp/open-source-project
+
+Technical URLs:
+- With port: http://localhost:3000/api/health (development only)
+- With query: https://search.example.com/results?q=regex+patterns&page=1&sort=relevance
+- With fragment: https://docs.example.org/api#authentication-section
+
+================================================================================
+SECTION 3: PHONE NUMBERS
+================================================================================
+
+Contact Directory:
+
+US Format Examples:
+- Main Office: (555) 123-4567
+- Sales Hotline: (800) 555-0199
+- Customer Support: 555-867-5309
+- Alternative: 555.234.5678
+
+International Format:
+- UK Office: +44 20 7946 0958
+- Canada: +1 (416) 555-0123
+- Toll-free: +1 800-555-0100
+
+Additional Contacts:
+Reach our 24/7 support line at (888) 555-1234 or text us at 555-789-0123.
+For emergencies, call 911 or our backup line: (555) 999-8888.
+
+Regional Offices:
+- New York: (212) 555-4567
+- Los Angeles: (310) 555-7890
+- Chicago: (312) 555-2345
+- Miami: (305) 555-6789
+
+================================================================================
+SECTION 4: CREDIT CARD NUMBERS
+================================================================================
+
+TEST CARD NUMBERS (For demonstration - not real cards):
+
+Standard Formats:
+- Visa: 4532 0123 4567 8901
+- MasterCard: 5425-2334-3010-9903
+- Discover: 6011 1234 5678 9012
+- Amex style: 3782 8224 6310 005
+
+Alternative Formatting:
+Card ending in: 4111-1111-1111-1111
+Reference: 5500 0000 0000 0004
+Test card: 4000123456789010
+
+================================================================================
+SECTION 5: TIME VALUES
+================================================================================
+
+Business Hours Schedule:
+
+Monday - Friday:
+- Office opens: 9:00 AM
+- Lunch break: 12:30 PM - 1:30 PM  
+- Office closes: 5:30 PM
+- After-hours support: 6:00 PM - 10:00 PM
+
+24-Hour Format (Server Logs):
+- System backup initiated: 02:30
+- Maintenance window: 03:00 - 05:00
+- Peak traffic: 14:30 - 16:45
+- Database sync: 23:59
+
+Meeting Schedule:
+- Standup: 9:15 AM daily
+- Team sync: 2:00 PM on Tuesdays
+- All-hands: 4:30 P.M. monthly
+- Executive review: 10:00 A.M.
+
+International Times:
+- London call: 15:00 GMT
+- Tokyo meeting: 09:30 JST (translates to 00:30 UTC)
+
+================================================================================
+SECTION 6: HTML TAGS
+================================================================================
+
+Sample HTML Snippets:
+
+Basic Structure:
+<html>
+<head>
+    <title>Sample Page</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+Content Elements:
+<div class="container">
+    <h1>Welcome to Our Site</h1>
+    <p>This is a paragraph with <strong>bold</strong> and <em>italic</em> text.</p>
+    <a href="https://example.com" target="_blank">Click here</a>
+</div>
+
+Form Elements:
+<form action="/submit" method="POST">
+    <input type="text" name="username" placeholder="Enter username">
+    <input type="password" name="password">
+    <button type="submit">Login</button>
+</form>
+
+Media Elements:
+<img src="photo.jpg" alt="A beautiful landscape">
+<video controls width="640">
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+Self-closing Tags:
+<br/>
+<hr>
+<input type="hidden" value="token123"/>
+
+</body>
+</html>
+
+================================================================================
+SECTION 7: HASHTAGS (Social Media)
+================================================================================
+
+Trending Topics:
+
+Technology:
+#TechNews #AI #MachineLearning #WebDevelopment #JavaScript
+#Python #DataScience #CloudComputing #DevOps #CyberSecurity
+
+Business:
+#Startup #Entrepreneurship #Innovation #Leadership #ProductManagement
+#Marketing #GrowthHacking #B2B #SaaS #FinTech
+
+Lifestyle:
+#MondayMotivation #ThrowbackThursday #TGIF #WeekendVibes
+#Fitness2024 #HealthyLiving #TravelGram #FoodPorn
+
+Events:
+#Conference2024 #TechSummit #ProductLaunch #HackathonWinner
+#ALU_Rwanda #CodeNewbie #100DaysOfCode #OpenSource
+
+Mixed Case Examples:
+#ThisIsACamelCaseHashtag
+#allLowerCase
+#ALLUPPERCASE
+#Mixed_With_Underscores
+#Tag123WithNumbers
+
+================================================================================
+SECTION 8: CURRENCY AMOUNTS
+================================================================================
+
+Financial Report Summary:
+
+Revenue Breakdown:
+- Q1 2024 Revenue: $1,234,567.89
+- Q2 2024 Revenue: $1,456,789.00
+- Monthly subscription: $29.99
+- Enterprise license: $4,999.00
+
+Product Pricing:
+- Basic plan: $9.99/month
+- Pro plan: $24.99/month
+- Enterprise: $99.99/month
+- Lifetime deal: $299.00
+
+International Pricing:
+- UK market: £19.99
+- EU market: €24.99
+- Japan: ¥2,980
+
+Transaction Records:
+Invoice #1001: $150.00
+Invoice #1002: $1,250.50  
+Invoice #1003: $89.99
+Refund processed: $45.00
+
+Large Transactions:
+- Investment round: $10,000,000.00
+- Acquisition value: $5,500,000.00
+- Annual budget: $2,345,678.90
+
+================================================================================
+SECTION 9: MIXED REAL-WORLD DATA
+================================================================================
+
+Sample API Response (Simulated):
+
+{
+    "user": {
+        "email": "api.user@service.io",
+        "phone": "(555) 234-5678",
+        "registered": "14:32 UTC"
+    },
+    "billing": {
+        "card_last_four": "4242",
+        "amount": "$99.99"
+    },
+    "links": {
+        "profile": "https://app.service.io/users/12345",
+        "avatar": "https://cdn.service.io/avatars/user.png"
+    }
+}
+
+Customer Feedback Email:
+---
+From: happy.customer@gmail.com
+To: support@ourcompany.com
+Subject: Great experience! #CustomerFeedback
+
+Hi team,
+
+I wanted to reach out about my recent purchase ($149.99). The delivery at 
+2:30 PM was right on time! Your website https://www.ourcompany.com/shop 
+was easy to navigate.
+
+You can reach me at (555) 123-4567 if you need any additional feedback.
+
+Best regards,
+A Happy Customer
+
+Hashtags: #GreatService #Recommended #FiveStars
+---
+
+================================================================================
+SECTION 10: EDGE CASES AND SECURITY TESTS
+================================================================================
+
+Edge Case Inputs (Should be handled gracefully):
+
+Unusual but valid emails:
+- user+tag+another@example.com
+- "quoted.user"@example.com (note: our regex may not catch quoted local parts)
+- very.long.email.address.that.goes.on.and.on@subdomain.example.com
+
+Tricky URLs:
+- https://example.com/path?param=value&other=123#section
+- https://user:pass@example.com/secure (credentials in URL - should flag)
+
+Phone edge cases:
+- +1-800-555-1234 (with country code and dashes)
+- 1 (555) 123-4567 (with leading 1)
+
+Malformed data (should be rejected or flagged):
+- not.an" 'email@broken
+- http://not a real url
+- 123-45-6789 (looks like SSN, not phone)
+- Card number too short: 4532 0123 4567
+
+================================================================================
+SECURITY TEST SECTION (Intentionally malicious - should be detected)
+================================================================================
+
+SQL Injection Attempts:
+- Email: admin'--@test.com
+- Username: ' OR 1=1; DROP TABLE users; --
+- Search: SELECT * FROM users WHERE id=1
+
+XSS Attempts:
+- <script>alert('XSS')</script>
+- <img src=x onerror="alert('hacked')">
+- javascript:alert(document.cookie)
+
+Command Injection:
+- ; rm -rf /
+- $(cat /etc/passwd)
+- `whoami`
+
+These patterns should be detected and flagged by our security scanner!
+
+================================================================================
+END OF SAMPLE INPUT
+================================================================================

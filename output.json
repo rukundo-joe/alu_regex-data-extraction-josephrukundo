@@ -1,0 +1,756 @@
+{
+  "meta": {
+    "length": 10044,
+    "timestamp": "2026-02-02T21:21:13.881Z",
+    "security": {
+      "hasThreats": true,
+      "threats": [
+        "sql",
+        "xss",
+        "shell"
+      ],
+      "severity": "HIGH"
+    }
+  },
+  "data": {
+    "emails": [
+      {
+        "value": "su***@techcorp.com",
+        "valid": true
+      },
+      {
+        "value": "sa***@techcorp.io",
+        "valid": true
+      },
+      {
+        "value": "te***@techcorp.co.uk",
+        "valid": true
+      },
+      {
+        "value": "bi***@payments.techcorp.com",
+        "valid": true
+      },
+      {
+        "value": "jo***@company.org",
+        "valid": true
+      },
+      {
+        "value": "ma***@startup.io",
+        "valid": true
+      },
+      {
+        "value": "ja***@enterprise.co.uk",
+        "valid": true
+      },
+      {
+        "value": "s.***@hospital.healthcare.org",
+        "valid": true
+      },
+      {
+        "value": "al***@consulting.firm.com",
+        "valid": true
+      },
+      {
+        "value": "ne***@updates.example.com",
+        "valid": true
+      },
+      {
+        "value": "in***@mail.example.org",
+        "valid": true
+      },
+      {
+        "value": "us***@tempmail.net",
+        "valid": true
+      },
+      {
+        "value": "co***@domain123.com",
+        "valid": true
+      },
+      {
+        "value": "us***@example.technology",
+        "valid": true
+      },
+      {
+        "value": "ad***@mail.server.company.co.uk",
+        "valid": true
+      },
+      {
+        "value": "ap***@service.io",
+        "valid": true
+      },
+      {
+        "value": "ha***@gmail.com",
+        "valid": true
+      },
+      {
+        "value": "su***@ourcompany.com",
+        "valid": true
+      },
+      {
+        "value": "us***@example.com",
+        "valid": true
+      },
+      {
+        "value": "ve***@subdomain.example.com",
+        "valid": true
+      },
+      {
+        "value": "pa***@example.com",
+        "valid": true
+      },
+      {
+        "value": "--***@test.com",
+        "valid": true
+      }
+    ],
+    "urls": [
+      {
+        "value": "https://www.techcorp.com",
+        "valid": true
+      },
+      {
+        "value": "https://developers.techcorp.io/docs",
+        "valid": true
+      },
+      {
+        "value": "https://api.techcorp.com/v2/users",
+        "valid": true
+      },
+      {
+        "value": "https://status.techcorp.com/incidents",
+        "valid": true
+      },
+      {
+        "value": "https://docs.example.org/getting-started",
+        "valid": true
+      },
+      {
+        "value": "https://api.example.com/v1/docs?format=json&lang=en",
+        "valid": true
+      },
+      {
+        "value": "https://cdn.example.net/assets/2024/resources.zip",
+        "valid": true
+      },
+      {
+        "value": "https://blog.company.io/articles/2024/01/new-features",
+        "valid": true
+      },
+      {
+        "value": "https://www.linkedin.com/company/techcorp",
+        "valid": true
+      },
+      {
+        "value": "https://github.com/techcorp/open-source-project",
+        "valid": true
+      },
+      {
+        "value": "https://search.example.com/results?q=regex+patterns&page=1&sort=relevance",
+        "valid": true
+      },
+      {
+        "value": "https://docs.example.org/api#authentication-section",
+        "valid": true
+      },
+      {
+        "value": "https://example.com",
+        "valid": true
+      },
+      {
+        "value": "https://app.service.io/users/12345",
+        "valid": true
+      },
+      {
+        "value": "https://cdn.service.io/avatars/user.png",
+        "valid": true
+      },
+      {
+        "value": "https://www.ourcompany.com/shop",
+        "valid": true
+      },
+      {
+        "value": "https://example.com/path?param=value&other=123#section",
+        "valid": true
+      }
+    ],
+    "phones": [
+      {
+        "value": "(***) ***-4567",
+        "digits": "5551234567"
+      },
+      {
+        "value": "(***) ***-0199",
+        "digits": "8005550199"
+      },
+      {
+        "value": "(***) ***-5309",
+        "digits": "5558675309"
+      },
+      {
+        "value": "(***) ***-5678",
+        "digits": "5552345678"
+      },
+      {
+        "value": "(***) ***-0123",
+        "digits": "14165550123"
+      },
+      {
+        "value": "(***) ***-0100",
+        "digits": "18005550100"
+      },
+      {
+        "value": "(***) ***-1234",
+        "digits": "8885551234"
+      },
+      {
+        "value": "(***) ***-0123",
+        "digits": "5557890123"
+      },
+      {
+        "value": "(***) ***-8888",
+        "digits": "5559998888"
+      },
+      {
+        "value": "(***) ***-4567",
+        "digits": "2125554567"
+      },
+      {
+        "value": "(***) ***-7890",
+        "digits": "3105557890"
+      },
+      {
+        "value": "(***) ***-2345",
+        "digits": "3125552345"
+      },
+      {
+        "value": "(***) ***-6789",
+        "digits": "3055556789"
+      },
+      {
+        "value": "(***) ***-3456",
+        "digits": "4000123456"
+      },
+      {
+        "value": "(***) ***-5678",
+        "digits": "5552345678"
+      },
+      {
+        "value": "(***) ***-4567",
+        "digits": "5551234567"
+      },
+      {
+        "value": "(***) ***-1234",
+        "digits": "18005551234"
+      },
+      {
+        "value": "(***) ***-4567",
+        "digits": "5551234567"
+      }
+    ],
+    "cards": [
+      {
+        "value": "****-****-****-8901",
+        "valid": false,
+        "note": "failed checksum"
+      },
+      {
+        "value": "****-****-****-9903",
+        "valid": true,
+        "note": null
+      },
+      {
+        "value": "****-****-****-9012",
+        "valid": false,
+        "note": "failed checksum"
+      },
+      {
+        "value": "****-****-****-1111",
+        "valid": true,
+        "note": null
+      },
+      {
+        "value": "****-****-****-0004",
+        "valid": true,
+        "note": null
+      },
+      {
+        "value": "****-****-****-9010",
+        "valid": false,
+        "note": "failed checksum"
+      }
+    ],
+    "times": [
+      {
+        "value": "9:00 AM",
+        "format": "12h"
+      },
+      {
+        "value": "12:30 PM",
+        "format": "12h"
+      },
+      {
+        "value": "1:30 PM",
+        "format": "12h"
+      },
+      {
+        "value": "5:30 PM",
+        "format": "12h"
+      },
+      {
+        "value": "6:00 PM",
+        "format": "12h"
+      },
+      {
+        "value": "10:00 PM",
+        "format": "12h"
+      },
+      {
+        "value": "02:30",
+        "format": "24h"
+      },
+      {
+        "value": "03:00",
+        "format": "24h"
+      },
+      {
+        "value": "05:00",
+        "format": "24h"
+      },
+      {
+        "value": "14:30",
+        "format": "24h"
+      },
+      {
+        "value": "16:45",
+        "format": "24h"
+      },
+      {
+        "value": "23:59",
+        "format": "24h"
+      },
+      {
+        "value": "9:15 AM",
+        "format": "12h"
+      },
+      {
+        "value": "2:00 PM",
+        "format": "12h"
+      },
+      {
+        "value": "4:30 P.M",
+        "format": "24h"
+      },
+      {
+        "value": "10:00 A.M",
+        "format": "24h"
+      },
+      {
+        "value": "15:00",
+        "format": "24h"
+      },
+      {
+        "value": "09:30",
+        "format": "24h"
+      },
+      {
+        "value": "00:30",
+        "format": "24h"
+      },
+      {
+        "value": "14:32",
+        "format": "24h"
+      },
+      {
+        "value": "2:30 PM",
+        "format": "12h"
+      }
+    ],
+    "html": [
+      {
+        "value": "&lt;html&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;head&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;title&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/title&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;meta charset=&quot;UTF-8&quot;&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css&quot;&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/head&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;body&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;div class=&quot;container&quot;&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;h1&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/h1&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;p&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;strong&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/strong&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;em&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/em&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/p&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;a href=&quot;https://example.com&quot; target=&quot;_blank&quot;&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/a&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/div&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;form action=&quot;/submit&quot; method=&quot;POST&quot;&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;input type=&quot;text&quot; name=&quot;username&quot; placeholder=&quot;Enter username&quot;&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;input type=&quot;password&quot; name=&quot;password&quot;&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;button type=&quot;submit&quot;&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;/button&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;/form&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;img src=&quot;photo.jpg&quot; alt=&quot;A beautiful landscape&quot;&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;video controls width=&quot;640&quot;&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;source src=&quot;video.mp4&quot; type=&quot;video/mp4&quot;&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/video&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;br/&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;hr&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;input type=&quot;hidden&quot; value=&quot;token123&quot;/&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;/body&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;/html&gt;",
+        "safe": true
+      },
+      {
+        "value": "&lt;script&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;/script&gt;",
+        "safe": false
+      },
+      {
+        "value": "&lt;img src=x onerror=&quot;alert(&#x27;hacked&#x27;)&quot;&gt;",
+        "safe": false
+      }
+    ],
+    "hashtags": [
+      {
+        "value": "#authentication"
+      },
+      {
+        "value": "#TechNews"
+      },
+      {
+        "value": "#AI"
+      },
+      {
+        "value": "#MachineLearning"
+      },
+      {
+        "value": "#WebDevelopment"
+      },
+      {
+        "value": "#JavaScript"
+      },
+      {
+        "value": "#Python"
+      },
+      {
+        "value": "#DataScience"
+      },
+      {
+        "value": "#CloudComputing"
+      },
+      {
+        "value": "#DevOps"
+      },
+      {
+        "value": "#CyberSecurity"
+      },
+      {
+        "value": "#Startup"
+      },
+      {
+        "value": "#Entrepreneurship"
+      },
+      {
+        "value": "#Innovation"
+      },
+      {
+        "value": "#Leadership"
+      },
+      {
+        "value": "#ProductManagement"
+      },
+      {
+        "value": "#Marketing"
+      },
+      {
+        "value": "#GrowthHacking"
+      },
+      {
+        "value": "#B2B"
+      },
+      {
+        "value": "#SaaS"
+      },
+      {
+        "value": "#FinTech"
+      },
+      {
+        "value": "#MondayMotivation"
+      },
+      {
+        "value": "#ThrowbackThursday"
+      },
+      {
+        "value": "#TGIF"
+      },
+      {
+        "value": "#WeekendVibes"
+      },
+      {
+        "value": "#Fitness2024"
+      },
+      {
+        "value": "#HealthyLiving"
+      },
+      {
+        "value": "#TravelGram"
+      },
+      {
+        "value": "#FoodPorn"
+      },
+      {
+        "value": "#Conference2024"
+      },
+      {
+        "value": "#TechSummit"
+      },
+      {
+        "value": "#ProductLaunch"
+      },
+      {
+        "value": "#HackathonWinner"
+      },
+      {
+        "value": "#ALU_Rwanda"
+      },
+      {
+        "value": "#CodeNewbie"
+      },
+      {
+        "value": "#OpenSource"
+      },
+      {
+        "value": "#ThisIsACamelCaseHashtag"
+      },
+      {
+        "value": "#allLowerCase"
+      },
+      {
+        "value": "#ALLUPPERCASE"
+      },
+      {
+        "value": "#Mixed_With_Underscores"
+      },
+      {
+        "value": "#Tag123WithNumbers"
+      },
+      {
+        "value": "#CustomerFeedback"
+      },
+      {
+        "value": "#GreatService"
+      },
+      {
+        "value": "#Recommended"
+      },
+      {
+        "value": "#FiveStars"
+      },
+      {
+        "value": "#section"
+      }
+    ],
+    "money": [
+      {
+        "value": "$1,234,567.89",
+        "amount": 1234567.89
+      },
+      {
+        "value": "$1,456,789.00",
+        "amount": 1456789
+      },
+      {
+        "value": "$29.99",
+        "amount": 29.99
+      },
+      {
+        "value": "$4,999.00",
+        "amount": 4999
+      },
+      {
+        "value": "$9.99",
+        "amount": 9.99
+      },
+      {
+        "value": "$24.99",
+        "amount": 24.99
+      },
+      {
+        "value": "$99.99",
+        "amount": 99.99
+      },
+      {
+        "value": "$299.00",
+        "amount": 299
+      },
+      {
+        "value": "£19.99",
+        "amount": 19.99
+      },
+      {
+        "value": "€24.99",
+        "amount": 24.99
+      },
+      {
+        "value": "¥2,980",
+        "amount": 2980
+      },
+      {
+        "value": "$150.00",
+        "amount": 150
+      },
+      {
+        "value": "$1,250.50",
+        "amount": 1250.5
+      },
+      {
+        "value": "$89.99",
+        "amount": 89.99
+      },
+      {
+        "value": "$45.00",
+        "amount": 45
+      },
+      {
+        "value": "$10,000,000.00",
+        "amount": 10000000
+      },
+      {
+        "value": "$5,500,000.00",
+        "amount": 5500000
+      },
+      {
+        "value": "$2,345,678.90",
+        "amount": 2345678.9
+      },
+      {
+        "value": "$99.99",
+        "amount": 99.99
+      },
+      {
+        "value": "$149.99",
+        "amount": 149.99
+      }
+    ]
+  },
+  "stats": {
+    "total": 188,
+    "emails": 22,
+    "urls": 17,
+    "phones": 18,
+    "cards": 6,
+    "times": 21,
+    "html": 38,
+    "hashtags": 46,
+    "money": 20
+  }
+}
